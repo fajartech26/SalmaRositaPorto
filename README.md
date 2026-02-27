@@ -1,2 +1,2 @@
-# SalmaRositaPorto
-This is Salma Rosita's Portofolio
+# SalmaRositaPortofolio
+This is Salma Rosita's Website Portofolio
